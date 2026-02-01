@@ -1,0 +1,275 @@
+[
+  {
+    "id": "1",
+    "title": "Iron Man Arc Reactor Poster",
+    "description": "High-quality poster featuring Iron Man's iconic Arc Reactor with glowing blue light effect",
+    "collection": "superhero",
+    "type": "poster",
+    "images": [
+      "https://images.unsplash.com/photo-1635805737707-575885ab0820?w=800",
+      "https://images.unsplash.com/photo-1608889335941-32ac5f2041b9?w=800"
+    ],
+    "price": 499,
+    "salePrice": 399,
+    "onSale": true,
+    "sizes": [
+      { "name": "A4", "price": 399, "available": true },
+      { "name": "A3", "price": 599, "available": true },
+      { "name": "12x18", "price": 799, "available": true }
+    ],
+    "stockQuantity": 50,
+    "featured": true,
+    "tags": ["marvel", "iron man", "superhero", "arc reactor"],
+    "createdAt": "2025-01-15T00:00:00.000Z",
+    "updatedAt": "2025-01-15T00:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "title": "Batman Dark Knight 3-Panel Set",
+    "description": "Stunning 3-panel wall art set featuring Batman in the shadows of Gotham City",
+    "collection": "superhero",
+    "type": "set",
+    "pieceCount": 3,
+    "images": [
+      "https://images.unsplash.com/photo-1608889476561-6242cfdbf622?w=800",
+      "https://images.unsplash.com/photo-1608889825103-eb5ed706fc64?w=800"
+    ],
+    "price": 1299,
+    "onSale": false,
+    "sizes": [
+      { "name": "12x18 each", "price": 1299, "available": true },
+      { "name": "18x24 each", "price": 1899, "available": true }
+    ],
+    "stockQuantity": 30,
+    "featured": true,
+    "tags": ["dc", "batman", "superhero", "gotham", "3-panel"],
+    "createdAt": "2025-01-10T00:00:00.000Z",
+    "updatedAt": "2025-01-10T00:00:00.000Z"
+  },
+  {
+    "id": "3",
+    "title": "Lamborghini Aventador Poster",
+    "description": "Sleek and powerful Lamborghini Aventador in stunning detail",
+    "collection": "car",
+    "type": "poster",
+    "images": [
+      "https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=800",
+      "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?w=800"
+    ],
+    "price": 599,
+    "salePrice": 449,
+    "onSale": true,
+    "sizes": [
+      { "name": "A4", "price": 449, "available": true },
+      { "name": "A3", "price": 649, "available": true },
+      { "name": "18x24", "price": 899, "available": true }
+    ],
+    "stockQuantity": 45,
+    "featured": true,
+    "tags": ["lamborghini", "supercar", "luxury", "sports car"],
+    "createdAt": "2025-01-12T00:00:00.000Z",
+    "updatedAt": "2025-01-12T00:00:00.000Z"
+  },
+  {
+    "id": "4",
+    "title": "Ferrari F8 Tributo 5-Panel Set",
+    "description": "Breathtaking 5-panel wall art showcasing the Ferrari F8 Tributo from multiple angles",
+    "collection": "car",
+    "type": "set",
+    "pieceCount": 5,
+    "images": [
+      "https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800",
+      "https://images.unsplash.com/photo-1592198084033-aade902d1aae?w=800"
+    ],
+    "price": 1999,
+    "onSale": false,
+    "sizes": [
+      { "name": "12x18 each", "price": 1999, "available": true },
+      { "name": "18x24 each", "price": 2799, "available": true }
+    ],
+    "stockQuantity": 20,
+    "featured": false,
+    "tags": ["ferrari", "supercar", "luxury", "5-panel", "italian"],
+    "createdAt": "2025-01-08T00:00:00.000Z",
+    "updatedAt": "2025-01-08T00:00:00.000Z"
+  },
+  {
+    "id": "5",
+    "title": "Interstellar Movie Poster",
+    "description": "Epic space exploration poster from Christopher Nolan's masterpiece",
+    "collection": "movie",
+    "type": "poster",
+    "images": [
+      "https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?w=800",
+      "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=800"
+    ],
+    "price": 549,
+    "onSale": false,
+    "sizes": [
+      { "name": "A4", "price": 549, "available": true },
+      { "name": "A3", "price": 749, "available": true },
+      { "name": "18x24", "price": 999, "available": true }
+    ],
+    "stockQuantity": 60,
+    "featured": true,
+    "tags": ["interstellar", "space", "sci-fi", "nolan"],
+    "createdAt": "2025-01-14T00:00:00.000Z",
+    "updatedAt": "2025-01-14T00:00:00.000Z"
+  },
+  {
+    "id": "6",
+    "title": "Breaking Bad Collage Set",
+    "description": "8-panel collage featuring iconic moments from Breaking Bad",
+    "collection": "tv-series",
+    "type": "collage",
+    "pieceCount": 8,
+    "images": [
+      "https://images.unsplash.com/photo-1574267432644-f610f5b7e4d7?w=800"
+    ],
+    "price": 2499,
+    "salePrice": 1999,
+    "onSale": true,
+    "sizes": [
+      { "name": "8x10 each", "price": 1999, "available": true },
+      { "name": "12x18 each", "price": 2999, "available": true }
+    ],
+    "stockQuantity": 15,
+    "featured": false,
+    "tags": ["breaking bad", "tv series", "drama", "collage"],
+    "createdAt": "2025-01-05T00:00:00.000Z",
+    "updatedAt": "2025-01-05T00:00:00.000Z"
+  },
+  {
+    "id": "7",
+    "title": "The Beatles Abbey Road Poster",
+    "description": "Iconic Abbey Road crossing image of The Beatles",
+    "collection": "music",
+    "type": "poster",
+    "images": [
+      "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800"
+    ],
+    "price": 499,
+    "onSale": false,
+    "sizes": [
+      { "name": "A4", "price": 499, "available": true },
+      { "name": "A3", "price": 699, "available": true },
+      { "name": "18x24", "price": 949, "available": true }
+    ],
+    "stockQuantity": 40,
+    "featured": false,
+    "tags": ["beatles", "music", "rock", "classic"],
+    "createdAt": "2025-01-11T00:00:00.000Z",
+    "updatedAt": "2025-01-11T00:00:00.000Z"
+  },
+  {
+    "id": "8",
+    "title": "Motivational Quote Sticker Pack",
+    "description": "Set of 20 inspirational quote stickers for laptops, notebooks, and more",
+    "collection": "motivational",
+    "type": "sticker",
+    "images": [
+      "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=800"
+    ],
+    "price": 299,
+    "salePrice": 199,
+    "onSale": true,
+    "sizes": [
+      { "name": "Standard Pack", "price": 199, "available": true }
+    ],
+    "stockQuantity": 100,
+    "featured": false,
+    "tags": ["motivational", "quotes", "stickers", "inspiration"],
+    "createdAt": "2025-01-13T00:00:00.000Z",
+    "updatedAt": "2025-01-13T00:00:00.000Z"
+  },
+  {
+    "id": "9",
+    "title": "Virat Kohli Cricket Poster",
+    "description": "Dynamic action shot of cricket legend Virat Kohli",
+    "collection": "cricket",
+    "type": "poster",
+    "images": [
+      "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800"
+    ],
+    "price": 549,
+    "onSale": false,
+    "sizes": [
+      { "name": "A4", "price": 549, "available": true },
+      { "name": "A3", "price": 749, "available": true },
+      { "name": "18x24", "price": 999, "available": true }
+    ],
+    "stockQuantity": 35,
+    "featured": true,
+    "tags": ["cricket", "virat kohli", "sports", "india"],
+    "createdAt": "2025-01-09T00:00:00.000Z",
+    "updatedAt": "2025-01-09T00:00:00.000Z"
+  },
+  {
+    "id": "10",
+    "title": "Cristiano Ronaldo Football Poster",
+    "description": "Stunning poster of football superstar Cristiano Ronaldo",
+    "collection": "football",
+    "type": "poster",
+    "images": [
+      "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=800"
+    ],
+    "price": 549,
+    "salePrice": 449,
+    "onSale": true,
+    "sizes": [
+      { "name": "A4", "price": 449, "available": true },
+      { "name": "A3", "price": 649, "available": true },
+      { "name": "18x24", "price": 899, "available": true }
+    ],
+    "stockQuantity": 55,
+    "featured": true,
+    "tags": ["football", "ronaldo", "sports", "soccer"],
+    "createdAt": "2025-01-07T00:00:00.000Z",
+    "updatedAt": "2025-01-07T00:00:00.000Z"
+  },
+  {
+    "id": "11",
+    "title": "Lewis Hamilton F1 Poster",
+    "description": "High-speed action poster of F1 champion Lewis Hamilton",
+    "collection": "f1",
+    "type": "poster",
+    "images": [
+      "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=800"
+    ],
+    "price": 599,
+    "onSale": false,
+    "sizes": [
+      { "name": "A4", "price": 599, "available": true },
+      { "name": "A3", "price": 799, "available": true },
+      { "name": "18x24", "price": 1099, "available": true }
+    ],
+    "stockQuantity": 25,
+    "featured": false,
+    "tags": ["f1", "formula 1", "hamilton", "racing", "mercedes"],
+    "createdAt": "2025-01-06T00:00:00.000Z",
+    "updatedAt": "2025-01-06T00:00:00.000Z"
+  },
+  {
+    "id": "12",
+    "title": "Cyberpunk 2077 Game Poster",
+    "description": "Neon-lit futuristic poster from the world of Cyberpunk 2077",
+    "collection": "video-game",
+    "type": "poster",
+    "images": [
+      "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800"
+    ],
+    "price": 549,
+    "salePrice": 449,
+    "onSale": true,
+    "sizes": [
+      { "name": "A4", "price": 449, "available": true },
+      { "name": "A3", "price": 649, "available": true },
+      { "name": "18x24", "price": 899, "available": true }
+    ],
+    "stockQuantity": 42,
+    "featured": true,
+    "tags": ["cyberpunk", "gaming", "video game", "futuristic"],
+    "createdAt": "2025-01-04T00:00:00.000Z",
+    "updatedAt": "2025-01-04T00:00:00.000Z"
+  }
+]

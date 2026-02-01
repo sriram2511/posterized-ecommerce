@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1",
+    "name": "Superhero",
+    "slug": "superhero",
+    "description": "Marvel, DC, and other superhero posters and wall art",
+    "icon": "🦸",
+    "productCount": 2
+  },
+  {
+    "id": "2",
+    "name": "Car",
+    "slug": "car",
+    "description": "Luxury and sports car posters featuring Lamborghini, Ferrari, and more",
+    "icon": "🏎️",
+    "productCount": 2
+  },
+  {
+    "id": "3",
+    "name": "Movie",
+    "slug": "movie",
+    "description": "Iconic movie posters from classic and modern films",
+    "icon": "🎬",
+    "productCount": 1
+  },
+  {
+    "id": "4",
+    "name": "TV Series",
+    "slug": "tv-series",
+    "description": "Posters and art from popular TV shows",
+    "icon": "📺",
+    "productCount": 1
+  },
+  {
+    "id": "5",
+    "name": "Music",
+    "slug": "music",
+    "description": "Music legends and iconic album art",
+    "icon": "🎵",
+    "productCount": 1
+  },
+  {
+    "id": "6",
+    "name": "Video Game",
+    "slug": "video-game",
+    "description": "Gaming posters from popular video games",
+    "icon": "🎮",
+    "productCount": 1
+  },
+  {
+    "id": "7",
+    "name": "Motivational",
+    "slug": "motivational",
+    "description": "Inspirational quotes and motivational art",
+    "icon": "💪",
+    "productCount": 1
+  },
+  {
+    "id": "8",
+    "name": "Cricket",
+    "slug": "cricket",
+    "description": "Cricket legends and memorable moments",
+    "icon": "🏏",
+    "productCount": 1
+  },
+  {
+    "id": "9",
+    "name": "Football",
+    "slug": "football",
+    "description": "Football stars and iconic matches",
+    "icon": "⚽",
+    "productCount": 1
+  },
+  {
+    "id": "10",
+    "name": "F1",
+    "slug": "f1",
+    "description": "Formula 1 racing and legendary drivers",
+    "icon": "🏁",
+    "productCount": 1
+  }
+]
